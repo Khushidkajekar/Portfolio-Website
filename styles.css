@@ -1,0 +1,36 @@
+body, h1, h2, p { margin: 0;
+    padding: 0;
+    }
+    /* Global Styles */ body {
+    font-family: Arial, sans-serif; line-height: 1.6;
+    }
+    header {
+    background-color: #eeabf7; color: #0f0e0f;
+    text-align: center; padding: 1rem;
+    }
+    main { padding: 2rem;
+    }
+    .profile { display: flex;
+    align-items: center;
+    }
+    .photo { flex: 1;
+    padding: 0 2rem;
+    }
+    .photo img { max-width: 100%; height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(12, 17, 17, 0.2);
+    }
+    .bio { flex: 2;
+    }
+    .box{
+        padding-top: 280px;
+    }
+    footer {
+    text-align: center; padding: 1rem 0;
+    background-color: #eea9e8; color: #161215;
+    }
+     /* Media Queries */
+    @media screen and (max-width: 768px) {
+    .profile {
+    flex-direction: column;
+    }} 
